@@ -1,0 +1,7 @@
+*.o
+*.obj
+*.exe
+*.dll
+output/
+mingw64/
+SFML-3.1.0/
